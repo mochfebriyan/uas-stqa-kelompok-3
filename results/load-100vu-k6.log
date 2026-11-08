@@ -1,0 +1,49 @@
+time="2026-11-07T12:50:44Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": EOF"
+time="2026-11-07T12:51:35Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:51:38Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:51:41Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:51:43Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Get \"http://host.docker.internal:54321/rest/v1/batch_bills?select=*&order=created_at.asc,id.asc&offset=0&limit=1000\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Get \"http://host.docker.internal:54321/rest/v1/customers?select=*&order=name.asc,id.asc&offset=0&limit=1000\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Get \"http://host.docker.internal:54321/rest/v1/batches?select=*&order=created_at.asc,id.asc&offset=0&limit=1000\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Get \"http://host.docker.internal:54321/rest/v1/batch_photos?select=*&order=position.asc,id.asc&offset=0&limit=1000\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Get \"http://host.docker.internal:54321/rest/v1/boxes?select=*&order=created_at.asc,id.asc&offset=0&limit=1000\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Get \"http://host.docker.internal:54321/rest/v1/items?select=*&order=created_at.asc,id.asc&offset=0&limit=1000\": dial: i/o timeout"
+time="2026-11-07T12:51:44Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:51:49Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:03Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:04Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:05Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:11Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:11Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:14Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": EOF"
+time="2026-11-07T12:52:24Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:25Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:25Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:38Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:38Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:39Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:45Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:52:48Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:53:11Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:53:13Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:53:47Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:55:24Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:55:26Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+time="2026-11-07T12:55:27Z" level=warning msg="Request Failed" error="Post \"http://host.docker.internal:54321/rest/v1/rpc/save_batch\": dial: i/o timeout"
+
+===== load-100vu (392 s) =====
+Max virtual users     : 100
+HTTP request  p50/p95 : 819 ms / 4286 ms   (p99 6826 ms, max 10214 ms)
+Dashboard load p50/p95: 8117 ms / 17702 ms
+Save batch    p50/p95 : 8909 ms / 19293 ms
+Throughput            : 104.0 req/s  (40750 requests)
+Error rate            : 0.21 %
+Thresholds:
+  FAIL  http_req_duration p(95)<2000
+  FAIL  save_batch_time p(95)<3000
+  FAIL  dashboard_load_time p(95)<2000
+  PASS  http_req_failed rate<0.01
+time="2026-11-07T12:56:17Z" level=error msg="thresholds on metrics 'dashboard_load_time, http_req_duration, save_batch_time' have been crossed"
+

@@ -1,0 +1,15 @@
+
+===== recovery (273 s) =====
+Max virtual users     : 20
+HTTP request  p50/p95 : 353 ms / 942 ms   (p99 1339 ms, max 3085 ms)
+Dashboard load p50/p95: 4450 ms / 6019 ms
+Save batch    p50/p95 : 4693 ms / 5901 ms
+Throughput            : 54.3 req/s  (14814 requests)
+Error rate            : 0.00 %
+Thresholds:
+  PASS  http_req_duration p(95)<2000
+  PASS  http_req_failed rate<0.01
+  FAIL  dashboard_load_time p(95)<2000
+  FAIL  save_batch_time p(95)<3000
+time="2026-11-07T13:29:44Z" level=error msg="thresholds on metrics 'dashboard_load_time, save_batch_time' have been crossed"
+

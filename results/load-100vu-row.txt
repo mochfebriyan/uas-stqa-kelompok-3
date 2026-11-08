@@ -1,0 +1,13 @@
+
+===== load-100vu (392 s) =====
+Max virtual users     : 100
+HTTP request  p50/p95 : 819 ms / 4286 ms   (p99 6826 ms, max 10214 ms)
+Dashboard load p50/p95: 8117 ms / 17702 ms
+Save batch    p50/p95 : 8909 ms / 19293 ms
+Throughput            : 104.0 req/s  (40750 requests)
+Error rate            : 0.21 %
+Thresholds:
+  FAIL  http_req_duration p(95)<2000
+  FAIL  save_batch_time p(95)<3000
+  FAIL  dashboard_load_time p(95)<2000
+  PASS  http_req_failed rate<0.01

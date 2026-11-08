@@ -1,0 +1,13 @@
+
+===== load-50vu-rls-opt (392 s) =====
+Max virtual users     : 50
+HTTP request  p50/p95 : 28 ms / 137 ms   (p99 235 ms, max 11318 ms)
+Dashboard load p50/p95: 274 ms / 1074 ms
+Save batch    p50/p95 : 285 ms / 1066 ms
+Throughput            : 298.9 req/s  (117206 requests)
+Error rate            : 0.00 %
+Thresholds:
+  PASS  http_req_failed rate<0.01
+  PASS  http_req_duration p(95)<2000
+  PASS  save_batch_time p(95)<3000
+  PASS  dashboard_load_time p(95)<2000
