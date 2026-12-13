@@ -1,0 +1,22 @@
+# Run: 2026-12-10T15:59:10Z app commit 87ff71d target http://localhost:5173 + http://127.0.0.1:54321
+
+Running 16 tests using 1 worker
+
+  ✓   1 e2e/admin-dashboard-2.spec.ts:118:1 › TC-05 satu batch berisi barang 2 pelanggan → 2 tagihan terpisah (1.3s)
+  ✓   2 e2e/admin-dashboard-2.spec.ts:148:1 › TC-08 harga barang 1 (batas bawah valid) diterima (1.0s)
+  ✓   3 e2e/admin-dashboard-2.spec.ts:165:1 › TC-09 konfirmasi pembayaran → Lunas, paid_at terisi (821ms)
+  ✓   4 e2e/admin-dashboard-2.spec.ts:181:1 › TC-10 tolak pembayaran → kembali Belum Bayar (811ms)
+  ✓   5 e2e/admin-dashboard-2.spec.ts:197:1 › TC-11 tagihan Lunas tidak bisa dikonfirmasi/ditolak/dibayar ulang (791ms)
+  ✓   6 e2e/admin-dashboard-2.spec.ts:213:1 › TC-12 buat box dan ubah status pengiriman → status batch ikut berubah (951ms)
+  ✓   7 e2e/admin-dashboard-2.spec.ts:256:1 › TC-13 isi box tidak bisa diubah setelah box meninggalkan Di WH Jepang (759ms)
+  ✓   8 e2e/admin-dashboard-2.spec.ts:281:1 › TC-14 tagihan pajak hanya bisa terbit setelah box Di Bea Cukai (1.2s)
+  ✓   9 e2e/admin-dashboard-2.spec.ts:325:1 › TC-15 alokasi pajak kartu dan non-kartu (7ms)
+  ✓  10 e2e/admin-dashboard-2.spec.ts:341:1 › TC-16 tagihan pajak Lunas tidak bisa dihapus (796ms)
+  ✓  11 e2e/admin-dashboard.spec.ts:47:1 › TC-01 login admin dengan kredensial valid (517ms)
+  ✓  12 e2e/admin-dashboard.spec.ts:54:1 › TC-02 login dengan sandi salah ditolak (382ms)
+  ✓  13 e2e/admin-dashboard.spec.ts:60:1 › TC-03 akun pelanggan (bukan admin) tidak bisa masuk dashboard (498ms)
+  ✓  14 e2e/admin-dashboard.spec.ts:66:1 › TC-04 simpan batch 1 pelanggan, 3 barang → 1 tagihan Rp150.000 + notifikasi (1.1s)
+  ✓  15 e2e/admin-dashboard.spec.ts:95:1 › TC-06 simpan batch tanpa Order ID WH ditolak (814ms)
+  ✓  16 e2e/admin-dashboard.spec.ts:108:1 › TC-07 harga barang 0 ditolak (770ms)
+
+  16 passed (13.3s)

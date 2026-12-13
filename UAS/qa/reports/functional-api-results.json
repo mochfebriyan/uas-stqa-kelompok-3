@@ -1,0 +1,22 @@
+{
+  "run": "2026-12-10T15:59:20.003Z",
+  "tc11_resubmit": {
+    "status": 400,
+    "message": "Tagihan ini sudah dibayar / menunggu konfirmasi."
+  },
+  "tc13_save_box_status": 204,
+  "tc14_early_publish": {
+    "status": 400,
+    "message": "Tagihan pajak baru bisa dipublikasikan setelah box sampai di Bea Cukai."
+  },
+  "tc15_preview": {
+    "total": "Rp 100.000",
+    "A": "Rp 20.000",
+    "B": "Rp 52.000",
+    "C": "Rp 28.000"
+  },
+  "tc16_delete": {
+    "status": 400,
+    "message": "Tagihan pajak yang sudah lunas / menunggu konfirmasi tidak bisa dihapus."
+  }
+}

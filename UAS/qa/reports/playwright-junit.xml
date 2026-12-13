@@ -1,0 +1,153 @@
+<testsuites id="" name="" tests="16" failures="0" skipped="0" errors="0" time="13.344579000000001">
+<testsuite name="admin-dashboard-2.spec.ts" timestamp="2026-12-10T15:59:10.903Z" hostname="" tests="10" failures="0" skipped="0" time="8.457" errors="0">
+<testcase name="TC-05 satu batch berisi barang 2 pelanggan → 2 tagihan terpisah" classname="admin-dashboard-2.spec.ts" time="1.294">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-05-sa-c7124-anggan-→-2-tagihan-terpisah/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-08 harga barang 1 (batas bawah valid) diterima" classname="admin-dashboard-2.spec.ts" time="1.012">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-08-ha-0a47c--batas-bawah-valid-diterima/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-09 konfirmasi pembayaran → Lunas, paid_at terisi" classname="admin-dashboard-2.spec.ts" time="0.821">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-09-ko-2dd91-aran-→-Lunas-paid-at-terisi/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-10 tolak pembayaran → kembali Belum Bayar" classname="admin-dashboard-2.spec.ts" time="0.811">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-10-to-46fd3-yaran-→-kembali-Belum-Bayar/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-11 tagihan Lunas tidak bisa dikonfirmasi/ditolak/dibayar ulang" classname="admin-dashboard-2.spec.ts" time="0.791">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-11-ta-e23d7-rmasi-ditolak-dibayar-ulang/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-12 buat box dan ubah status pengiriman → status batch ikut berubah" classname="admin-dashboard-2.spec.ts" time="0.951">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-12-bu-d1735-→-status-batch-ikut-berubah/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-13 isi box tidak bisa diubah setelah box meninggalkan Di WH Jepang" classname="admin-dashboard-2.spec.ts" time="0.759">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-13-is-08609-x-meninggalkan-Di-WH-Jepang/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-14 tagihan pajak hanya bisa terbit setelah box Di Bea Cukai" classname="admin-dashboard-2.spec.ts" time="1.215">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-14-ta-306cd-it-setelah-box-Di-Bea-Cukai/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-15 alokasi pajak kartu dan non-kartu" classname="admin-dashboard-2.spec.ts" time="0.007">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-16 tagihan pajak Lunas tidak bisa dihapus" classname="admin-dashboard-2.spec.ts" time="0.796">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-2-TC-16-ta-37723-ak-Lunas-tidak-bisa-dihapus/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="admin-dashboard.spec.ts" timestamp="2026-12-10T15:59:10.903Z" hostname="" tests="6" failures="0" skipped="0" time="4.069" errors="0">
+<testcase name="TC-01 login admin dengan kredensial valid" classname="admin-dashboard.spec.ts" time="0.517">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-TC-01-login-admin-dengan-kredensial-valid/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-02 login dengan sandi salah ditolak" classname="admin-dashboard.spec.ts" time="0.382">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-TC-02-login-dengan-sandi-salah-ditolak/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-03 akun pelanggan (bukan admin) tidak bisa masuk dashboard" classname="admin-dashboard.spec.ts" time="0.498">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-TC-03-akun-3c4e9--tidak-bisa-masuk-dashboard/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-04 simpan batch 1 pelanggan, 3 barang → 1 tagihan Rp150.000 + notifikasi" classname="admin-dashboard.spec.ts" time="1.088">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-TC-04-simp-79173-agihan-Rp150-000-notifikasi/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-06 simpan batch tanpa Order ID WH ditolak" classname="admin-dashboard.spec.ts" time="0.814">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-TC-06-simpan-batch-tanpa-Order-ID-WH-ditolak/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-07 harga barang 0 ditolak" classname="admin-dashboard.spec.ts" time="0.77">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/admin-dashboard-TC-07-harga-barang-0-ditolak/test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

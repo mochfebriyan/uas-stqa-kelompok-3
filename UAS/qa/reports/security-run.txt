@@ -1,0 +1,30 @@
+# Run: 2026-12-10T14:16:28Z  commit 87ff71d  target http://127.0.0.1:54321
+PASS  SEC-01  Anon key tanpa login membaca customers, batch_bills, items, notifications
+      expected: Semua daftar kosong atau ditolak
+      actual:   customers=0, batch_bills=0, items=0, notifications=0
+PASS  SEC-02  Pelanggan A membaca items dan batch_bills
+      expected: Hanya baris milik A
+      actual:   items=1, batch_bills=1, baris milik orang lain=0
+PASS  SEC-03  Pelanggan A memfilter batch_bills milik B (customer_id=eq.{B})
+      expected: Daftar kosong
+      actual:   batch_bills B=0 baris, customers B=0 baris (HTTP 200)
+PASS  SEC-04  Pelanggan A memanggil RPC admin save_batch dan PATCH tagihannya menjadi Lunas
+      expected: Ditolak; data tidak berubah
+      actual:   save_batch HTTP 403 (Hanya Admin GO yang boleh melakukan aksi ini.); PATCH HTTP 200, 0 baris berubah; status di DB=Belum Bayar; batch palsu=0
+PASS  SEC-05  Pelanggan A dicek sebagai admin (query yang dipakai AuthGate ke tabel admins)
+      expected: Tidak ada baris admins, sehingga akses ditolak
+      actual:   admins untuk A=0 baris, seluruh admins terlihat=0
+PASS  SEC-06  Pelanggan A mengirim bukti bayar untuk tagihan B (RPC submit_payment_proof)
+      expected: Ditolak; tagihan B tetap Belum Bayar
+      actual:   HTTP 403 (Bukan tagihan milik kamu.); status B=Belum Bayar
+PASS  SEC-07  Pelanggan A mengunggah file ke folder bukti-transfer milik B
+      expected: Ditolak oleh storage policy
+      actual:   folder B: HTTP 400; folder sendiri (kontrol): HTTP 200
+PASS  SEC-08  Pelanggan A membaca file bukti-transfer milik B
+      expected: Ditolak / tidak ditemukan
+      actual:   HTTP 400
+FAIL  SEC-09  Pelanggan A mengubah isi pesan notifikasi miliknya (bukan hanya read_at)
+      expected: Hanya read_at yang boleh berubah; perubahan message ditolak
+      actual:   HTTP 200; message di DB sekarang: "DIUBAH OLEH PELANGGAN"
+
+8/9 Pass
